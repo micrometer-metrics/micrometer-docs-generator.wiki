@@ -1,1 +1,1 @@
-Welcome to the micrometer-docs-generator wiki!
+For reference documentation, visit https://micrometer.io/.
